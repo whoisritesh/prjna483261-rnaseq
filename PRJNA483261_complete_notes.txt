@@ -1,0 +1,301 @@
+================================================================================
+PRJNA483261: Mus musculus Bulk RNA-seq Pipeline — Complete Study & Run Notes
+================================================================================
+Author        : Ritesh Kumar Padhan (@whoisritesh)
+Repository    : https://github.com/whoisritesh/prjna483261-rnaseq
+Server Path   : /data/kanaka/ritesh/prjna483261
+BioProject    : PRJNA483261
+Organism      : Mus musculus (Reference: Ensembl GRCm39 cDNA)
+Samples       : 12 paired-end runs (SRR7657872 - SRR7657883)
+Conditions    : Control, Acute Infected, Chronic Infected
+Date          : December 2026
+================================================================================
+
+
+1. PIPELINE OVERVIEW
+--------------------------------------------------------------------------------
+SRA / ENA Paired-End FASTQ (12 samples: SRR7657872–SRR7657883)
+        |
+        v
+  aria2c (multi-connection download) + gzip -t integrity check
+        |
+        v
+  fastqc / fastp (adapter detection, quality trimming, HTML & JSON QC)
+        |
+        v
+  kallisto quant (Ensembl GRCm39 cDNA index -> abundance.tsv / abundance.h5)
+        |
+        v
+  tximport + DESeq2 (R 4.5.3, VST normalization, PCA, heatmap, 3 contrasts)
+        |
+        v
+  GO BP & KEGG Pathway Enrichment (ORA, BH correction, padj < 0.05)
+    - Offline Python : gseapy + local GMT files + GRCm39 gene symbols (3 contrasts)
+    - R Bioconductor : clusterProfiler v4.18.4 + org.Mm.eg.db v3.22.0 (acute vs control)
+
+
+2. ENVIRONMENT SETUP (ROOTLESS MICROMAMBA)
+--------------------------------------------------------------------------------
+All tools live inside a single user-space micromamba environment:
+  /data/kanaka/ritesh/micromamba_root/envs/.venv
+
+Manual activation only (auto-activation was removed from ~/.bashrc so SSH login
+always lands cleanly in the base shell with no error messages).
+
+2.1 Activate / Deactivate
+  micromamba activate .venv
+  micromamba deactivate
+
+2.2 Install R 4.5.3 + Bioconductor Packages inside .venv
+  /data/kanaka/ritesh/micromamba_root/envs/.venv/bin/micromamba install -n .venv -y \
+    -c conda-forge -c bioconda \
+    r-base \
+    r-ggplot2 \
+    r-ggrepel \
+    r-pheatmap \
+    r-dplyr \
+    bioconductor-deseq2 \
+    bioconductor-tximport \
+    bioconductor-edger \
+    bioconductor-limma \
+    bioconductor-clusterprofiler \
+    bioconductor-org.mm.eg.db \
+    bioconductor-rhdf5
+
+2.3 Verify Active R and Installed Packages
+  which R Rscript
+
+  Rscript -e '
+    cat("=== Active R ===\n", R.version.string, "\n\n")
+    pkgs <- c("DESeq2", "tximport", "ggplot2", "ggrepel", "pheatmap",
+              "dplyr", "edgeR", "limma", "clusterProfiler", "org.Mm.eg.db", "rhdf5")
+    for (pkg in pkgs) {
+      ok <- requireNamespace(pkg, quietly = TRUE)
+      cat(sprintf("  %-18s : %s\n", pkg, if (ok) "OK (inside .venv)" else "MISSING"))
+    }
+  '
+
+2.4 Core Software Versions / Stack
+  - CLI / Upstream : aria2c, fastp, fastqc, kallisto, samtools, wget
+  - Python         : 3.11 (pandas, gseapy)
+  - R              : 4.5.3 (DESeq2, tximport, edgeR, limma, clusterProfiler v4.18.4,
+                     org.Mm.eg.db v3.22.0, rhdf5, ggplot2, ggrepel, pheatmap, dplyr)
+
+
+3. CLEAN SHELL LOGIN FIX (NO AUTO-ACTIVATE, NO OLD PATH ERRORS)
+--------------------------------------------------------------------------------
+Old ~/.bashrc lines pointing to /data/kanaka/ritesh/bin/micromamba caused:
+  -bash: /data/kanaka/ritesh/bin/micromamba: No such file or directory
+
+Fix used:
+  cp ~/.bashrc ~/.bashrc.bak
+  sed -i '/# >>> auto-activate .venv globally >>>/,/# <<< auto-activate .venv globally <<</d' ~/.bashrc
+  sed -i '/# Auto-activate micromamba .venv/,/^fi$/d' ~/.bashrc
+  sed -i '\|micromamba_root/envs/.venv/bin|d' ~/.bashrc ~/.bash_profile ~/.profile 2>/dev/null || true
+  sed -i '\|/data/kanaka/ritesh/bin/micromamba|d' ~/.bashrc ~/.bash_profile ~/.profile 2>/dev/null || true
+
+Manual-only init block in ~/.bashrc:
+  # >>> micromamba initialize (manual activation only) >>>
+  export MAMBA_ROOT_PREFIX="/data/kanaka/ritesh/micromamba_root"
+  if [ -f "$HOME/.local/bin/micromamba" ]; then
+    eval "$("$HOME/.local/bin/micromamba" shell hook --shell bash)"
+  elif [ -f "/data/kanaka/ritesh/micromamba_root/envs/.venv/bin/micromamba" ]; then
+    eval "$("/data/kanaka/ritesh/micromamba_root/envs/.venv/bin/micromamba" shell hook --shell bash)"
+  fi
+  # <<< micromamba initialize <<<
+
+
+4. STEP-BY-STEP PIPELINE COMMANDS
+--------------------------------------------------------------------------------
+Per-sample steps (1-5) use SRR7657872 as the concrete single-sample example.
+Cohort steps (6 & 8) run across ALL 12 samples (SRR7657872 - SRR7657883).
+
+--- STEP 0: Create Project Workspace ---
+  mkdir -p /data/kanaka/ritesh/prjna483261/{raw_reads,trimmed,qc,refs/genesets,kallisto_quant,results,results_enrichment,logs,metadata}
+  cd /data/kanaka/ritesh/prjna483261
+
+--- STEP 1: Download & Verify Paired-End FASTQ (Example: SRR7657872) ---
+  # Option A: Direct FASTQ from ENA via aria2c (fastest, skips fasterq-dump)
+  aria2c -x 8 -s 8 -d raw_reads \
+    "ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_1.fastq.gz"
+  aria2c -x 8 -s 8 -d raw_reads \
+    "ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_2.fastq.gz"
+
+  # Option B: Via NCBI SRA Toolkit
+  # prefetch SRR7657872 -O sra_cache/
+  # fasterq-dump --split-files sra_cache/SRR7657872/SRR7657872.sra -O raw_reads/
+  # gzip raw_reads/SRR7657872_*.fastq
+
+  # Verify gzip integrity
+  gzip -t raw_reads/SRR7657872_*.fastq.gz && ls -lh raw_reads/SRR7657872_*.fastq.gz
+
+--- STEP 2: Raw Quality Control (FastQC, Example: SRR7657872) ---
+  fastqc -t 4 -o qc/ raw_reads/SRR7657872_1.fastq.gz raw_reads/SRR7657872_2.fastq.gz
+
+--- STEP 3: Adapter & Quality Trimming (fastp, Example: SRR7657872) ---
+  fastp \
+    -i raw_reads/SRR7657872_1.fastq.gz \
+    -I raw_reads/SRR7657872_2.fastq.gz \
+    -o trimmed/SRR7657872_1.trimmed.fastq.gz \
+    -O trimmed/SRR7657872_2.trimmed.fastq.gz \
+    --detect_adapter_for_pe \
+    --thread 8 \
+    --html qc/SRR7657872_fastp.html \
+    --json qc/SRR7657872_fastp.json
+
+--- STEP 4: Build GRCm39 Kallisto Index & ID Maps (Run Once) ---
+  kallisto index -i refs/grcm39.idx refs/Mus_musculus.GRCm39.cdna.all.fa.gz
+
+  # transcript_id -> gene_id (for tximport / DESeq2)
+  zgrep "^>" refs/Mus_musculus.GRCm39.cdna.all.fa.gz | awk '{
+    tid=substr($1,2); gid="";
+    for(i=1;i<=NF;i++) if($i ~ /^gene:/) gid=substr($i,6);
+    if(gid!="") print tid"\t"gid;
+  }' > refs/tx2gene.tsv
+
+  # Ensembl gene_id -> mouse gene symbol (for offline annotation; 35,962 symbols)
+  zgrep "^>" refs/Mus_musculus.GRCm39.cdna.all.fa.gz | awk '{
+    gid=""; gsym="";
+    for(i=1;i<=NF;i++){
+      if($i ~ /^gene:/) gid=substr($i,6);
+      if($i ~ /^gene_symbol:/) gsym=substr($i,13);
+    }
+    sub(/\..*$/, "", gid);
+    if(gid!="" && gsym!="") print gid"\t"gsym;
+  }' | sort -u > refs/gene_id_to_symbol.tsv
+
+--- STEP 5: Transcript Quantification (Kallisto, Example: SRR7657872) ---
+  mkdir -p kallisto_quant/SRR7657872
+
+  kallisto quant \
+    -i refs/grcm39.idx \
+    -o kallisto_quant/SRR7657872 \
+    -t 8 \
+    trimmed/SRR7657872_1.trimmed.fastq.gz \
+    trimmed/SRR7657872_2.trimmed.fastq.gz
+
+  # Repeat Steps 1-5 for all 12 samples (SRR7657872 - SRR7657883), then verify:
+  ls kallisto_quant/*/abundance.tsv | wc -l    # Expected: 12
+
+--- STEP 6: Differential Expression (tximport + DESeq2, All 12 Samples) ---
+  Rscript run_deseq2.R
+
+  What run_deseq2.R does:
+    1. Reads PRJNA483261_meta_full.tsv and loads all 12 kallisto abundance files
+       via tximport(..., tx2gene = tx2gene, ignoreTxVersion = FALSE).
+    2. Builds DESeqDataSet with design = ~ condition and runs DESeq(dds).
+    3. Computes VST-normalized counts for PCA and sample correlation heatmap.
+    4. Exports DEG CSVs and volcano plots for 3 contrasts:
+         - acute_infected_vs_control
+         - chronic_infected_vs_control
+         - chronic_vs_acute_infected
+
+--- STEP 7: Download Local GO & KEGG GMT Files (Run Once, Offline Afterwards) ---
+  wget -qO refs/genesets/GO_BP_2023.gmt \
+    "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2023"
+  wget -qO refs/genesets/KEGG_2019_Mouse.gmt \
+    "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=KEGG_2019_Mouse"
+
+--- STEP 8A: Offline Pathway Enrichment (Python gseapy, All 3 Contrasts) ---
+  python run_enrichment_offline.py
+
+  Outputs 21 files in results_enrichment/: annotated DEG CSVs, symbol-labeled
+  volcano plots, GO BP & KEGG CSVs, and dot plots for all 3 contrasts.
+
+--- STEP 8B: R Bioconductor Pathway Enrichment (clusterProfiler, Acute vs Control) ---
+  Save as run_clusterprofiler.R and run with Rscript run_clusterprofiler.R:
+
+  library(clusterProfiler)
+  library(org.Mm.eg.db)
+  library(ggplot2)
+
+  df <- read.csv("results/DESeq2_acute_infected_vs_control_all.csv")
+  df$ensembl_clean <- sub("\\..*$", "", df$gene_id)
+
+  sig_genes <- unique(df$ensembl_clean[df$status != "NS"])
+  bg_genes  <- unique(df$ensembl_clean)
+
+  # GO Biological Process (ORA against tested gene universe)
+  ego <- enrichGO(
+    gene = sig_genes, universe = bg_genes,
+    OrgDb = org.Mm.eg.db, keyType = "ENSEMBL",
+    ont = "BP", pAdjustMethod = "BH",
+    pvalueCutoff = 0.05, readable = TRUE
+  )
+  p_go <- dotplot(ego, showCategory = 15) + ggtitle("GO BP: Acute Infected vs Control")
+  ggsave("results_enrichment/clusterProfiler_GO_BP_acute.png", plot = p_go, width = 9, height = 6, dpi = 300)
+  write.csv(as.data.frame(ego), "results_enrichment/clusterProfiler_GO_BP_acute.csv", row.names = FALSE)
+
+  # KEGG (requires Entrez IDs via org.Mm.eg.db)
+  entrez_map <- bitr(sig_genes, fromType = "ENSEMBL", toType = "ENTREZID", OrgDb = org.Mm.eg.db)
+  ekegg <- enrichKEGG(gene = entrez_map$ENTREZID, organism = "mmu", pvalueCutoff = 0.05)
+  p_kegg <- dotplot(ekegg, showCategory = 15) + ggtitle("KEGG: Acute Infected vs Control")
+  ggsave("results_enrichment/clusterProfiler_KEGG_acute.png", plot = p_kegg, width = 9, height = 6, dpi = 300)
+  write.csv(as.data.frame(ekegg), "results_enrichment/clusterProfiler_KEGG_acute.csv", row.names = FALSE)
+
+--- STEP 9: Package Lightweight Results Archive ---
+  zip -r PRJNA483261_results_bundle.zip \
+    results/ results_enrichment/ qc/ metadata/ logs/ \
+    PRJNA483261_meta_full.tsv PRJNA483261_metadata.tsv \
+    run_deseq2.R run_enrichment_offline.py run_clusterprofiler.R \
+    download_one_sra.sh run_sra.sh watch_and_process.sh \
+    refs/tx2gene.tsv refs/gene_id_to_symbol.tsv refs/genesets/ \
+    kallisto_quant/*/abundance.tsv kallisto_quant/*/run_info.json
+
+  Output: PRJNA483261_results_bundle.zip (~82 MB)
+  Skipped: raw_reads/ (70G), trimmed/, sra_cache/, refs/*.fa.gz, refs/*.idx, abundance.h5
+
+
+5. HOW DEGs -> PATHWAY ENRICHMENT WORKS (METHODOLOGY NOTES)
+--------------------------------------------------------------------------------
+1. DESeq2 DEG Table: Contains gene_id (ENSMUSG...), log2FoldChange, padj, and
+   status (Up / Down / NS) for each contrast.
+2. Target vs. Background Universe:
+     - Target (sig_genes) : Significant DEGs only (status != "NS")
+     - Background         : All genes actually tested in DESeq2 (avoids tissue bias)
+3. ID Mapping:
+     - Offline gseapy     : ENSMUSG... -> mouse gene symbols (refs/gene_id_to_symbol.tsv)
+     - R clusterProfiler  : ENSEMBL -> GO BP via org.Mm.eg.db; ENSEMBL -> Entrez ID
+                            via bitr() for KEGG (organism = "mmu"). 3.85% unmapped
+                            IDs in bitr() is normal (pseudogenes/retired IDs).
+4. Statistical Test (ORA): Hypergeometric / Fisher's exact test checking whether
+   pathway genes are over-represented in sig_genes vs. background, followed by
+   Benjamini-Hochberg (BH) correction (padj < 0.05).
+5. Why NOT WGCNA here?
+   WGCNA generally needs 15+ samples for stable gene-gene correlations. With 12
+   samples, direct ORA from DESeq2 DEGs is cleaner and less noisy.
+
+Alternative Enrichment Options:
+  - Preranked GSEA (gseapy.prerank using DESeq2 Wald stat, no padj cutoff)
+  - Web tools: g:Profiler (biit.cs.ut.ee/gprofiler/gost), ShinyGO, DAVID, WebGestalt
+  - Pathway coloring: KEGG Mapper (genome.jp/kegg/mapper/color.html)
+
+
+6. KEY BIOLOGICAL FINDINGS
+--------------------------------------------------------------------------------
+- PCA Separation : Clear clustering across conditions (PC1: 77%, PC2: 10% variance).
+- Acute vs Ctrl  : Strong innate immune response, IFN-gamma signaling, and
+                   GTPase-mediated defense mechanisms.
+- Chronic vs Ctrl: Shift toward adaptive immunity, B-cell activation, and humoral
+                   immune responses.
+
+
+7. REPOSITORY & GIT NOTES
+--------------------------------------------------------------------------------
+GitHub Repo : https://github.com/whoisritesh/prjna483261-rnaseq
+Branch      : main (commit df29e8d + README.md)
+
+Key .gitignore rules:
+  raw_reads/
+  trimmed/
+  sra_cache/
+  refs/*.fa.gz
+  refs/*.idx
+  kallisto_quant/*/abundance.h5
+
+Optional cleanup on server (only if you no longer need raw FASTQs):
+  # rm -rf /data/kanaka/ritesh/prjna483261/raw_reads/
+
+================================================================================
+END OF NOTES
+================================================================================
