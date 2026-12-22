@@ -1,0 +1,13 @@
+2026-12-22T08:17:06 prefetch.3.4.1: 1) Resolving 'SRR7657883'...
+2026-12-22T08:17:09 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-12-22T08:17:10 prefetch.3.4.1: 1) Downloading 'SRR7657883'...
+2026-12-22T08:17:10 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-12-22T08:17:10 prefetch.3.4.1:  Downloading via HTTPS...
+2026-12-22T10:16:20 prefetch.3.4.1:  HTTPS download succeed
+2026-12-22T10:16:26 prefetch.3.4.1:  'SRR7657883' is valid: 3640590660 bytes were streamed from 3640588708
+2026-12-22T10:16:26 prefetch.3.4.1: 1) 'SRR7657883' was downloaded successfully
+2026-12-22T10:16:26 prefetch.3.4.1: 1) Resolving 'SRR7657883's dependencies...
+2026-12-22T10:16:26 prefetch.3.4.1: 'SRR7657883' has 0 unresolved dependencies
+spots read      : 30,120,695
+reads read      : 60,241,390
+reads written   : 60,241,390

@@ -1,0 +1,19 @@
+# Heavy raw data & caches
+raw_reads/
+trimmed/
+sra_cache/
+
+# Large reference binaries
+refs/*.fa.gz
+refs/*.idx
+kallisto_quant/*/abundance.h5
+
+# Optional: uncomment if PRJNA483261_results_bundle.zip is > 100 MB
+# PRJNA483261_results_bundle.zip
+
+# OS / editor clutter
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData

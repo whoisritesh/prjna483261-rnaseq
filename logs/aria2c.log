@@ -1,0 +1,452 @@
+2026-12-21 08:46:49.857657 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 08:54:28.807243 [ERROR] [AbstractCommand.cc:377] CUID#19 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/004/SRR7657874/SRR7657874_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 08:56:59.155695 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 09:00:35.255383 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 09:06:56.619932 [ERROR] [AbstractCommand.cc:377] CUID#30 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:11:50.207392 [ERROR] [AbstractCommand.cc:377] CUID#28 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 09:11:50.623768 [ERROR] [AbstractCommand.cc:377] CUID#43 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:12:33.440226 [ERROR] [AbstractCommand.cc:377] CUID#25 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:12:33.453181 [NOTICE] [RequestGroupMan.cc:424] Download GID#64b88dc5c47fabd1 not complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 09:14:48.354860 [ERROR] [AbstractCommand.cc:377] CUID#36 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:15:43.837670 [ERROR] [AbstractCommand.cc:377] CUID#38 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:16:01.528413 [ERROR] [AbstractCommand.cc:377] CUID#51 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 09:16:02.505835 [ERROR] [AbstractCommand.cc:377] CUID#53 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:16:02.727697 [ERROR] [AbstractCommand.cc:377] CUID#52 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:16:03.917036 [ERROR] [AbstractCommand.cc:377] CUID#35 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:16:08.414776 [ERROR] [AbstractCommand.cc:377] CUID#33 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 09:16:08.743558 [ERROR] [AbstractCommand.cc:377] CUID#34 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:17:30.422392 [ERROR] [AbstractCommand.cc:377] CUID#39 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:18:31.636803 [ERROR] [AbstractCommand.cc:377] CUID#49 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:18:43.158869 [ERROR] [AbstractCommand.cc:377] CUID#37 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 09:18:51.411508 [ERROR] [AbstractCommand.cc:377] CUID#40 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/007/SRR7657877/SRR7657877_2.fastq.gz
+Exception: [HttpConnection.cc:156] errorCode=1 Got EOF from the server.
+2026-12-21 09:18:51.414248 [NOTICE] [RequestGroupMan.cc:424] Download GID#944a664adc7e34cd not complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 09:25:24.751430 [ERROR] [AbstractCommand.cc:377] CUID#54 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:26:56.970324 [ERROR] [AbstractCommand.cc:377] CUID#50 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:28:00.534295 [ERROR] [AbstractCommand.cc:377] CUID#55 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 09:34:08.809275 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 09:38:31.778792 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 09:38:32.739481 [NOTICE] [RequestGroup.cc:251] GID#e9c6f0c90f551d8a - Download has already completed: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 09:38:32.740879 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 09:38:32.847295 [NOTICE] [RequestGroup.cc:251] GID#f60e7bde854a41e5 - Download has already completed: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 09:38:32.848088 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 09:38:35.296087 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 09:38:36.731070 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 09:38:38.309874 [NOTICE] [RequestGroup.cc:251] GID#4069420f30ebaf88 - Download has already completed: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 09:38:38.310466 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 09:38:41.069845 [ERROR] [AbstractCommand.cc:377] CUID#45 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:41:57.464388 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 09:41:59.556123 [ERROR] [AbstractCommand.cc:377] CUID#54 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:46:24.106319 [ERROR] [AbstractCommand.cc:377] CUID#41 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:46:44.432553 [ERROR] [AbstractCommand.cc:377] CUID#44 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:47:49.693090 [ERROR] [AbstractCommand.cc:377] CUID#43 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:48:24.708343 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 09:48:25.693764 [ERROR] [AbstractCommand.cc:377] CUID#101 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:48:25.694060 [NOTICE] [RequestGroupMan.cc:424] Download GID#0ab74867dd9816a7 not complete: 
+2026-12-21 09:48:27.103036 [ERROR] [AbstractCommand.cc:377] CUID#38 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:48:37.055974 [ERROR] [AbstractCommand.cc:377] CUID#108 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:48:37.066669 [ERROR] [AbstractCommand.cc:377] CUID#107 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:48:37.080787 [ERROR] [AbstractCommand.cc:377] CUID#103 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:49:23.898480 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 09:49:25.110966 [ERROR] [AbstractCommand.cc:377] CUID#72 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:49:25.113352 [ERROR] [AbstractCommand.cc:377] CUID#67 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:49:25.130556 [ERROR] [AbstractCommand.cc:377] CUID#71 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:53:30.365498 [ERROR] [AbstractCommand.cc:377] CUID#48 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/009/SRR7657879/SRR7657879_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:53:30.370205 [NOTICE] [RequestGroupMan.cc:424] Download GID#3a7ee921129f215b not complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 09:53:32.655906 [ERROR] [AbstractCommand.cc:377] CUID#120 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:56:53.027500 [ERROR] [AbstractCommand.cc:377] CUID#55 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:58:30.686824 [ERROR] [AbstractCommand.cc:377] CUID#48 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:59:33.660233 [ERROR] [AbstractCommand.cc:377] CUID#52 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/000/SRR7657880/SRR7657880_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:59:39.890832 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 09:59:41.934229 [ERROR] [AbstractCommand.cc:377] CUID#87 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 09:59:42.128681 [ERROR] [AbstractCommand.cc:377] CUID#89 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:00:44.680188 [ERROR] [AbstractCommand.cc:377] CUID#69 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:00:55.122347 [ERROR] [AbstractCommand.cc:377] CUID#102 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:03:06.128937 [ERROR] [AbstractCommand.cc:377] CUID#68 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:04:15.433405 [ERROR] [AbstractCommand.cc:377] CUID#90 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:04:15.640196 [ERROR] [AbstractCommand.cc:377] CUID#106 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: SSL I/O error
+2026-12-21 10:04:23.883264 [ERROR] [AbstractCommand.cc:377] CUID#104 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:04:29.566742 [ERROR] [AbstractCommand.cc:377] CUID#92 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:04:39.382986 [ERROR] [AbstractCommand.cc:377] CUID#73 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:08:13.938915 [ERROR] [AbstractCommand.cc:377] CUID#93 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:09:08.489731 [ERROR] [AbstractCommand.cc:377] CUID#124 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:09:08.574521 [ERROR] [AbstractCommand.cc:377] CUID#91 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:09:09.902386 [ERROR] [AbstractCommand.cc:377] CUID#119 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:09:20.714586 [ERROR] [AbstractCommand.cc:377] CUID#109 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:09:25.401054 [ERROR] [AbstractCommand.cc:377] CUID#118 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:10:00.502751 [ERROR] [AbstractCommand.cc:377] CUID#105 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:10:00.511079 [NOTICE] [RequestGroupMan.cc:424] Download GID#e95074e92985ab71 not complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 10:10:01.368797 [ERROR] [AbstractCommand.cc:377] CUID#117 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:10:01.943835 [ERROR] [AbstractCommand.cc:377] CUID#123 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:10:09.461599 [ERROR] [AbstractCommand.cc:349] CUID#141 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_1.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 10:10:09.461844 [NOTICE] [RequestGroupMan.cc:424] Download GID#749c9e337748b13a not complete: 
+2026-12-21 10:10:10.266097 [ERROR] [AbstractCommand.cc:377] CUID#146 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:10.266346 [NOTICE] [RequestGroupMan.cc:424] Download GID#45d1adc1a4552967 not complete: 
+2026-12-21 10:10:11.969662 [ERROR] [AbstractCommand.cc:377] CUID#122 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:16.284001 [ERROR] [AbstractCommand.cc:377] CUID#156 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:16.310813 [ERROR] [AbstractCommand.cc:377] CUID#154 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:22.046731 [ERROR] [AbstractCommand.cc:377] CUID#155 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:25.579694 [ERROR] [AbstractCommand.cc:377] CUID#151 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:10:28.270952 [ERROR] [AbstractCommand.cc:377] CUID#88 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:11:02.255673 [ERROR] [AbstractCommand.cc:377] CUID#74 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:11:30.718475 [ERROR] [AbstractCommand.cc:377] CUID#86 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:11:30.733668 [NOTICE] [RequestGroupMan.cc:424] Download GID#b826f42552eac826 not complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 10:11:31.697379 [ERROR] [AbstractCommand.cc:377] CUID#115 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:11:31.697679 [NOTICE] [RequestGroupMan.cc:424] Download GID#85cff63318265eff not complete: 
+2026-12-21 10:12:01.085263 [ERROR] [AbstractCommand.cc:377] CUID#121 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/006/SRR7657876/SRR7657876_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:12:01.088579 [NOTICE] [RequestGroupMan.cc:424] Download GID#dc0ef1c7981596d2 not complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 10:12:33.316038 [ERROR] [AbstractCommand.cc:377] CUID#116 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657872/SRR7657872_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:33.316368 [NOTICE] [RequestGroupMan.cc:424] Download GID#4e887f3dd9019c50 not complete: 
+2026-12-21 10:12:34.892616 [ERROR] [AbstractCommand.cc:377] CUID#118 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:35.647302 [ERROR] [AbstractCommand.cc:377] CUID#122 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:35.650063 [ERROR] [AbstractCommand.cc:377] CUID#124 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:35.650939 [ERROR] [AbstractCommand.cc:377] CUID#123 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:35.852646 [ERROR] [AbstractCommand.cc:377] CUID#120 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:36.645923 [ERROR] [AbstractCommand.cc:377] CUID#119 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:36.649419 [NOTICE] [RequestGroupMan.cc:424] Download GID#379b24bef8394d47 not complete: raw_reads/SRR7657882_1.fastq.gz
+2026-12-21 10:12:37.631497 [ERROR] [AbstractCommand.cc:377] CUID#138 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:37.631836 [NOTICE] [RequestGroupMan.cc:424] Download GID#755c096d4267c66b not complete: 
+2026-12-21 10:12:41.019658 [ERROR] [AbstractCommand.cc:377] CUID#139 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:41.019889 [NOTICE] [RequestGroupMan.cc:424] Download GID#19afa3ad381c2417 not complete: 
+2026-12-21 10:12:41.993734 [ERROR] [AbstractCommand.cc:377] CUID#140 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:41.994041 [NOTICE] [RequestGroupMan.cc:424] Download GID#c4d561a42cdbe0e7 not complete: 
+2026-12-21 10:12:42.952131 [ERROR] [AbstractCommand.cc:377] CUID#141 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:42.952388 [NOTICE] [RequestGroupMan.cc:424] Download GID#8078d5f6b60ee394 not complete: 
+2026-12-21 10:12:43.920084 [ERROR] [AbstractCommand.cc:377] CUID#142 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:43.920369 [NOTICE] [RequestGroupMan.cc:424] Download GID#c8fa4de2f087f209 not complete: 
+2026-12-21 10:12:51.252039 [ERROR] [AbstractCommand.cc:349] CUID#143 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 10:12:51.252253 [NOTICE] [RequestGroupMan.cc:424] Download GID#e151185eadd13a73 not complete: 
+2026-12-21 10:12:51.849733 [ERROR] [AbstractCommand.cc:377] CUID#152 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:12:53.101152 [ERROR] [AbstractCommand.cc:349] CUID#144 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_2.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_2.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 10:12:53.101272 [NOTICE] [RequestGroupMan.cc:424] Download GID#7377b185659be2eb not complete: 
+2026-12-21 10:12:55.886837 [ERROR] [AbstractCommand.cc:377] CUID#150 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:12:55.889438 [ERROR] [AbstractCommand.cc:377] CUID#153 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:12:56.080858 [ERROR] [AbstractCommand.cc:377] CUID#147 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:12:56.084347 [NOTICE] [RequestGroupMan.cc:424] Download GID#3f20bf7c517baf34 not complete: raw_reads/SRR7657882_1.fastq.gz
+2026-12-21 10:13:12.328040 [ERROR] [AbstractCommand.cc:377] CUID#170 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:13:18.398739 [ERROR] [AbstractCommand.cc:377] CUID#166 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:13:18.590428 [ERROR] [AbstractCommand.cc:377] CUID#183 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:13:28.224351 [ERROR] [AbstractCommand.cc:377] CUID#167 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:15:27.964455 [ERROR] [AbstractCommand.cc:377] CUID#145 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:16:19.169215 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 10:16:20.112515 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 10:16:20.113257 [NOTICE] [RequestGroupMan.cc:424] Download GID#27cfce10a19d0951 not complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 10:16:20.113464 [NOTICE] [RequestGroupMan.cc:424] Download GID#1b0b5fdd638cf969 not complete: raw_reads/SRR7657878_1.fastq.gz
+2026-12-21 10:16:26.979905 [ERROR] [AbstractCommand.cc:349] CUID#191 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:16:26.980475 [ERROR] [AbstractCommand.cc:349] CUID#194 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:16:26.980915 [ERROR] [AbstractCommand.cc:349] CUID#193 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:16:27.836768 [ERROR] [AbstractCommand.cc:349] CUID#189 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:16:28.837921 [ERROR] [AbstractCommand.cc:377] CUID#169 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:16:28.838232 [ERROR] [AbstractCommand.cc:377] CUID#171 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:16:28.838311 [ERROR] [AbstractCommand.cc:377] CUID#172 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:16:29.451853 [ERROR] [AbstractCommand.cc:349] CUID#188 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:16:30.242818 [ERROR] [AbstractCommand.cc:349] CUID#180 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:17:17.303402 [ERROR] [AbstractCommand.cc:377] CUID#168 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_2.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:17:17.304140 [NOTICE] [RequestGroupMan.cc:424] Download GID#310dfec5a74dfc83 not complete: raw_reads/SRR7657882_2.fastq.gz
+2026-12-21 10:17:51.474987 [NOTICE] [RequestGroup.cc:251] GID#00d892cae52e211d - Download has already completed: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 10:17:51.475798 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 10:17:56.391907 [NOTICE] [RequestGroup.cc:251] GID#193206f410940b7c - Download has already completed: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 10:17:56.392433 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 10:17:58.009070 [NOTICE] [RequestGroup.cc:251] GID#4460d07d152cff07 - Download has already completed: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 10:17:58.009681 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 10:17:59.235515 [NOTICE] [RequestGroup.cc:251] GID#82b117f3cdbefcb5 - Download has already completed: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 10:17:59.236312 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 10:18:17.171651 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 10:21:18.983092 [ERROR] [AbstractCommand.cc:349] CUID#208 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_2.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=1 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_2.fastq.gz
+  -> [SocketCore.cc:1019] errorCode=1 SSL/TLS handshake failure: protocol error
+2026-12-21 10:21:18.983722 [NOTICE] [RequestGroupMan.cc:424] Download GID#6306f32daa11d569 not complete: 
+2026-12-21 10:21:25.192693 [ERROR] [AbstractCommand.cc:377] CUID#190 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_1.fastq.gz
+Exception: [AbstractCommand.cc:340] errorCode=2 Timeout.
+2026-12-21 10:21:25.193672 [NOTICE] [RequestGroupMan.cc:424] Download GID#c6a23e854949f545 not complete: raw_reads/SRR7657883_1.fastq.gz
+2026-12-21 10:21:43.151699 [ERROR] [AbstractCommand.cc:377] CUID#214 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:21:43.159192 [ERROR] [AbstractCommand.cc:377] CUID#218 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:21:43.345360 [ERROR] [AbstractCommand.cc:377] CUID#220 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:21:48.392862 [NOTICE] [RequestGroup.cc:251] GID#5ffed6a2f318e65d - Download has already completed: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 10:21:48.393626 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 10:21:49.356964 [NOTICE] [RequestGroup.cc:251] GID#bd06720c6a74ea4c - Download has already completed: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 10:21:49.357653 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 10:21:50.367112 [NOTICE] [RequestGroup.cc:251] GID#ac3653042cfc853f - Download has already completed: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 10:21:50.370252 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 10:21:51.313830 [NOTICE] [RequestGroup.cc:251] GID#ff66225aa2e60c0f - Download has already completed: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 10:21:51.314698 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 10:25:24.105309 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 10:25:24.648675 [NOTICE] [RequestGroup.cc:251] GID#cb642e0744449edd - Download has already completed: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 10:25:24.649076 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 10:25:26.109984 [NOTICE] [RequestGroup.cc:251] GID#bb8967d2f0b36771 - Download has already completed: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 10:25:26.110662 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 10:25:27.469704 [NOTICE] [RequestGroup.cc:251] GID#3cc0a1c7524fcf70 - Download has already completed: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 10:25:27.470416 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 10:26:20.446868 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 10:26:20.638341 [NOTICE] [RequestGroup.cc:251] GID#772dae37e9c3a156 - Download has already completed: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 10:26:20.639142 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 10:26:21.605418 [NOTICE] [RequestGroup.cc:251] GID#797758a5b3570049 - Download has already completed: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 10:26:21.605880 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 10:26:22.204140 [NOTICE] [RequestGroup.cc:251] GID#fdfd5becd06aa713 - Download has already completed: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 10:26:22.204912 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 10:30:00.163201 [ERROR] [AbstractCommand.cc:377] CUID#229 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:30:16.396282 [ERROR] [AbstractCommand.cc:377] CUID#230 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:35:27.140791 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 10:35:57.407593 [ERROR] [AbstractCommand.cc:377] CUID#210 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:36:28.040708 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 10:37:12.291228 [ERROR] [AbstractCommand.cc:377] CUID#225 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:39:06.585256 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657873_2.fastq.gz
+2026-12-21 10:39:11.413009 [ERROR] [AbstractCommand.cc:377] CUID#219 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:40:15.775927 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 10:41:00.792081 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 10:44:24.118630 [ERROR] [AbstractCommand.cc:377] CUID#215 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:46:36.317066 [ERROR] [AbstractCommand.cc:377] CUID#216 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:48:47.134254 [ERROR] [AbstractCommand.cc:377] CUID#246 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:52:32.318579 [ERROR] [AbstractCommand.cc:377] CUID#242 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:52:50.796194 [ERROR] [AbstractCommand.cc:377] CUID#256 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 10:53:01.576329 [ERROR] [AbstractCommand.cc:377] CUID#241 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:53:35.192424 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657875_1.fastq.gz
+2026-12-21 10:53:36.185025 [ERROR] [AbstractCommand.cc:377] CUID#260 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/005/SRR7657875/SRR7657875_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:53:36.185349 [NOTICE] [RequestGroupMan.cc:424] Download GID#1d1514474c930016 not complete: 
+2026-12-21 10:53:42.548039 [ERROR] [AbstractCommand.cc:377] CUID#263 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:54:41.185908 [ERROR] [AbstractCommand.cc:377] CUID#217 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657873/SRR7657873_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 10:54:41.188583 [NOTICE] [RequestGroupMan.cc:424] Download GID#536ec7fc454fe5ef not complete: raw_reads/SRR7657873_1.fastq.gz
+2026-12-21 10:54:43.103142 [ERROR] [AbstractCommand.cc:377] CUID#281 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_2.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 11:02:56.878802 [ERROR] [AbstractCommand.cc:377] CUID#269 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 11:08:07.356807 [ERROR] [AbstractCommand.cc:377] CUID#279 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: SSL I/O error
+2026-12-21 11:10:02.921241 [ERROR] [AbstractCommand.cc:377] CUID#267 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 11:10:12.526057 [ERROR] [AbstractCommand.cc:377] CUID#264 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 11:10:27.844645 [ERROR] [AbstractCommand.cc:377] CUID#276 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_2.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 11:10:28.381929 [ERROR] [AbstractCommand.cc:377] CUID#268 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [SocketCore.cc:886] errorCode=1 Failed to receive data, cause: protocol error
+2026-12-21 11:10:30.535402 [ERROR] [AbstractCommand.cc:377] CUID#265 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/008/SRR7657878/SRR7657878_1.fastq.gz
+Exception: [AbstractCommand.cc:856] errorCode=1 Failed to establish connection, cause: Connection refused
+2026-12-21 11:11:59.270837 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 11:11:59.272516 [NOTICE] [RequestGroupMan.cc:424] Download GID#da812168b1e387b9 not complete: raw_reads/SRR7657878_1.fastq.gz
+2026-12-21 11:11:59.276212 [NOTICE] [RequestGroupMan.cc:424] Download GID#8bcb0f919f57b035 not complete: raw_reads/SRR7657878_2.fastq.gz
+2026-12-21 11:11:59.278048 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 11:11:59.283215 [NOTICE] [RequestGroupMan.cc:424] Download GID#f373564a2de7636a not complete: raw_reads/SRR7657872_1.fastq.gz
+2026-12-21 11:11:59.285855 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 11:11:59.286996 [NOTICE] [RequestGroupMan.cc:424] Download GID#192f4abde6a5dad0 not complete: raw_reads/SRR7657872_1.fastq.gz
+2026-12-21 11:12:01.286360 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 11:12:07.228502 [NOTICE] [RequestGroup.cc:251] GID#4e22e368d87d0b15 - Download has already completed: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 11:12:07.228907 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 11:12:07.819509 [NOTICE] [RequestGroup.cc:251] GID#881ccc3dc5bad6e7 - Download has already completed: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 11:12:07.819755 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 11:12:07.854287 [NOTICE] [RequestGroup.cc:251] GID#fa479fdcfb779331 - Download has already completed: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 11:12:07.854505 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 11:12:12.540438 [NOTICE] [RequestGroup.cc:251] GID#7eecdea914e9acb4 - Download has already completed: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 11:12:12.541754 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 11:12:12.738887 [NOTICE] [RequestGroup.cc:251] GID#34cc0c7a43f71c63 - Download has already completed: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 11:12:12.739341 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 11:12:13.085402 [NOTICE] [RequestGroup.cc:251] GID#03e9aa7ba8cf327f - Download has already completed: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 11:12:13.085969 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 11:12:18.519402 [NOTICE] [RequestGroup.cc:251] GID#d3466376d5aa3a93 - Download has already completed: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 11:12:18.519918 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 11:12:18.588197 [NOTICE] [RequestGroup.cc:251] GID#773378193673c0a9 - Download has already completed: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 11:12:18.588684 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 11:12:18.785194 [NOTICE] [RequestGroup.cc:251] GID#1aa5c81f46d8a841 - Download has already completed: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 11:12:18.785700 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 11:12:24.577607 [NOTICE] [RequestGroup.cc:251] GID#e48a6f77be074fc5 - Download has already completed: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 11:12:24.577788 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 11:14:34.859711 [ERROR] [AbstractCommand.cc:349] CUID#28 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 11:14:35.046630 [ERROR] [AbstractCommand.cc:349] CUID#31 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/002/SRR7657882/SRR7657882_1.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 11:28:48.355918 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657872_1.fastq.gz
+2026-12-21 11:51:40.608715 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657872_2.fastq.gz
+2026-12-21 12:01:23.618704 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657883_1.fastq.gz
+2026-12-21 12:02:08.059916 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657882_2.fastq.gz
+2026-12-21 12:02:08.417856 [NOTICE] [RequestGroup.cc:251] GID#bb761b95513f44ca - Download has already completed: raw_reads/SRR7657873_2.fastq.gz
+2026-12-21 12:02:08.418322 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657873_2.fastq.gz
+2026-12-21 12:02:09.600953 [NOTICE] [RequestGroup.cc:251] GID#c1d13fedde2a3410 - Download has already completed: raw_reads/SRR7657875_1.fastq.gz
+2026-12-21 12:02:09.601270 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657875_1.fastq.gz
+2026-12-21 12:07:10.654580 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657873_1.fastq.gz
+2026-12-21 12:13:29.456377 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657878_1.fastq.gz
+2026-12-21 12:34:02.807689 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657878_2.fastq.gz
+2026-12-21 12:35:17.839888 [ERROR] [AbstractCommand.cc:349] CUID#47 - Download aborted. URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_2.fastq.gz
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR765/003/SRR7657883/SRR7657883_2.fastq.gz
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+2026-12-21 12:38:50.677694 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657883_2.fastq.gz
+2026-12-21 12:50:08.515633 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657882_1.fastq.gz
+2026-12-21 12:55:28.811732 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657875_2.fastq.gz
+2026-12-21 13:13:21.291316 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 13:13:21.321970 [NOTICE] [RequestGroupMan.cc:424] Download GID#3b913bede6b11b4e not complete: raw_reads/SRR7657881_1.fastq.gz
+2026-12-21 13:13:21.331145 [NOTICE] [RequestGroupMan.cc:424] Download GID#5f7eabf73b4e98c8 not complete: raw_reads/SRR7657881_2.fastq.gz
+2026-12-21 13:53:26.144496 [NOTICE] [Context.cc:310] Downloading 24 item(s)
+2026-12-21 13:53:31.356855 [NOTICE] [RequestGroup.cc:251] GID#2f45f16847277248 - Download has already completed: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 13:53:31.357701 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 13:53:31.469476 [NOTICE] [RequestGroup.cc:251] GID#47498e5fbecbfbc9 - Download has already completed: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 13:53:31.470079 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657874_1.fastq.gz
+2026-12-21 13:53:34.475914 [NOTICE] [RequestGroup.cc:251] GID#787254a26071d7dd - Download has already completed: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 13:53:34.476585 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_1.fastq.gz
+2026-12-21 13:53:34.639250 [NOTICE] [RequestGroup.cc:251] GID#2277a46f2a950cf9 - Download has already completed: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 13:53:34.639712 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657877_2.fastq.gz
+2026-12-21 13:53:39.323959 [NOTICE] [RequestGroup.cc:251] GID#7b1b1ba57e663ab5 - Download has already completed: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 13:53:39.324296 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_1.fastq.gz
+2026-12-21 13:53:39.376580 [NOTICE] [RequestGroup.cc:251] GID#d35e1e74f95eade0 - Download has already completed: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 13:53:39.377015 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657879_2.fastq.gz
+2026-12-21 13:53:46.315229 [NOTICE] [RequestGroup.cc:251] GID#c6c848c2ec6e0ed9 - Download has already completed: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 13:53:46.315986 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_1.fastq.gz
+2026-12-21 13:53:46.369396 [NOTICE] [RequestGroup.cc:251] GID#ac44815340ca9d9d - Download has already completed: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 13:53:46.369986 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657880_2.fastq.gz
+2026-12-21 13:53:52.187972 [NOTICE] [RequestGroup.cc:251] GID#623a8cd1458668f7 - Download has already completed: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 13:53:52.188700 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_1.fastq.gz
+2026-12-21 13:53:52.281752 [NOTICE] [RequestGroup.cc:251] GID#83ee062446de6a70 - Download has already completed: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 13:53:52.282312 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657876_2.fastq.gz
+2026-12-21 13:54:00.080079 [NOTICE] [RequestGroup.cc:251] GID#28164c2123c033f2 - Download has already completed: raw_reads/SRR7657872_1.fastq.gz
+2026-12-21 13:54:00.080833 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657872_1.fastq.gz
+2026-12-21 13:54:01.016597 [NOTICE] [RequestGroup.cc:251] GID#c2d4ba192f1cbaae - Download has already completed: raw_reads/SRR7657872_2.fastq.gz
+2026-12-21 13:54:01.017274 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657872_2.fastq.gz
+2026-12-21 13:54:13.621748 [NOTICE] [RequestGroup.cc:251] GID#fcacf2699b332f9c - Download has already completed: raw_reads/SRR7657882_1.fastq.gz
+2026-12-21 13:54:13.622450 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657882_1.fastq.gz
+2026-12-21 13:54:14.021349 [NOTICE] [RequestGroup.cc:251] GID#dcef4e388be0ad89 - Download has already completed: raw_reads/SRR7657882_2.fastq.gz
+2026-12-21 13:54:14.022216 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657882_2.fastq.gz
+2026-12-21 13:54:19.648312 [NOTICE] [RequestGroup.cc:251] GID#9d38adc837a89288 - Download has already completed: raw_reads/SRR7657883_1.fastq.gz
+2026-12-21 13:54:19.649134 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657883_1.fastq.gz
+2026-12-21 13:54:19.729060 [NOTICE] [RequestGroup.cc:251] GID#88b789b17478aa56 - Download has already completed: raw_reads/SRR7657883_2.fastq.gz
+2026-12-21 13:54:19.729715 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657883_2.fastq.gz
+2026-12-21 13:54:25.235628 [NOTICE] [RequestGroup.cc:251] GID#46f6f287a60e7693 - Download has already completed: raw_reads/SRR7657873_2.fastq.gz
+2026-12-21 13:54:25.239568 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657873_2.fastq.gz
+2026-12-21 13:54:25.243800 [NOTICE] [RequestGroup.cc:251] GID#2fe8fa74c2aa3a39 - Download has already completed: raw_reads/SRR7657873_1.fastq.gz
+2026-12-21 13:54:25.244308 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657873_1.fastq.gz
+2026-12-21 13:54:26.080883 [NOTICE] [RequestGroup.cc:251] GID#712acb1a80e0d247 - Download has already completed: raw_reads/SRR7657875_2.fastq.gz
+2026-12-21 13:54:26.081662 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657875_2.fastq.gz
+2026-12-21 13:54:26.085035 [NOTICE] [RequestGroup.cc:251] GID#9e6fc2c9fa88f543 - Download has already completed: raw_reads/SRR7657875_1.fastq.gz
+2026-12-21 13:54:26.085423 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657875_1.fastq.gz
+2026-12-21 13:54:27.016667 [NOTICE] [RequestGroup.cc:251] GID#695f0f62bb88133a - Download has already completed: raw_reads/SRR7657878_1.fastq.gz
+2026-12-21 13:54:27.017458 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657878_1.fastq.gz
+2026-12-21 13:54:27.101923 [NOTICE] [RequestGroup.cc:251] GID#2052c24c2672c8ba - Download has already completed: raw_reads/SRR7657878_2.fastq.gz
+2026-12-21 13:54:27.102919 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657878_2.fastq.gz
+2026-12-21 14:02:02.974876 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657881_1.fastq.gz
+2026-12-21 14:12:45.570285 [NOTICE] [RequestGroup.cc:1214] Download complete: raw_reads/SRR7657881_2.fastq.gz

@@ -1,0 +1,4 @@
+2026-12-21 14:31:43.008108 [NOTICE] [Context.cc:310] Downloading 23 item(s)
+2026-12-21 14:38:20.737899 [NOTICE] [DownloadEngine.cc:265] Emergency shutdown sequence commencing...
+2026-12-21 14:38:20.742445 [NOTICE] [RequestGroupMan.cc:424] Download GID#29f3508560a5e69e not complete: raw_reads/SRR7657874_2.fastq.gz
+2026-12-21 14:38:20.751001 [NOTICE] [RequestGroupMan.cc:424] Download GID#ec96cf5e5b0f9a31 not complete: raw_reads/SRR7657877_1.fastq.gz

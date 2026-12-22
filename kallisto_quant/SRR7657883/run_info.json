@@ -1,0 +1,14 @@
+{
+	"n_targets": 319954,
+	"n_bootstraps": 100,
+	"n_processed": 29733712,
+	"n_pseudoaligned": 26598949,
+	"n_unique": 3295382,
+	"p_pseudoaligned": 89.5,
+	"p_unique": 11.1,
+	"kallisto_version": "0.52.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Tue Dec 22 10:57:52 2026",
+	"call": "kallisto quant -i refs/grcm39.idx -o kallisto_quant/SRR7657883 -b 100 -t 8 trimmed/SRR7657883_1.trim.fastq.gz trimmed/SRR7657883_2.trim.fastq.gz"
+}
